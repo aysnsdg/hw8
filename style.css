@@ -1,0 +1,48 @@
+body{
+    background-color: gray;
+}
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.prCard{
+    width: 300px;
+    padding: 20px;
+    margin: 100px;
+    border: 2px solid red;
+    border-radius: 15px;
+    background-color: white;
+    text-align: center;
+    position: relative;
+}
+.prPhoto{
+    width: 100px;
+    height: 100px;
+    border-radius: 15px;
+}
+.s1{
+    width: 20px;
+    height: 20px;
+    background-color: red;
+    border-radius: 50%;
+    position:absolute;
+}
+.box{
+    width: 40px;
+    height: 40px;
+    background-color: orange;
+    position: relative;
+    left: 20px;
+    top: 20px;
+
+}
+.fixed{
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    padding: 10px 20px;
+    background-color: blueviolet;
+    color: white;
+    border-radius: 15px;
+}
